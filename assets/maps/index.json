@@ -1,0 +1,10 @@
+{
+ "maps": [
+  {
+   "id": "sample_floor_0",
+   "file": "sample_floor_0.json",
+   "name": "نقشه آزمایشی - طبقه ۰",
+   "isSample": true
+  }
+ ]
+}
